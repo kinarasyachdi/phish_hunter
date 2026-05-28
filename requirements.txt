@@ -1,0 +1,9 @@
+Flask
+flask-cors
+numpy
+tensorflow
+joblib
+easyocr
+Pillow
+pypdf
+python-docx
